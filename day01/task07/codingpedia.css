@@ -1,0 +1,26 @@
+.content {
+    background-color: grey;
+}
+
+/* le contenu (header, nav, main, etc.) reste blanc */
+header, nav, main, aside, footer {
+    background-color: white;
+}
+
+/* Flexbox : main = 80%, aside = 20% */
+main, aside {
+    display: inline-block;
+    vertical-align: top;
+}
+main {
+    width: 80%;
+}
+aside { 
+    width: 20%;
+}
+
+/* Grid pour le header : titre + menu */
+header {
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+}
